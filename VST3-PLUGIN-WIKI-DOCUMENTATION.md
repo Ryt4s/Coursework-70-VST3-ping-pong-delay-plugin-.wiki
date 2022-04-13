@@ -1,4 +1,3 @@
-VST3 PLUGIN WIKI DOCUMENTATION
 Home
 The VST3 plugin developed implements the ping-pong delay effect, a stereo feedback delay bounced back and forth between the right and left channels and has a stereo input and output. The following parameters, which are applied by default on the same channel, are also included; a delay time of (0-3000 milliseconds), feedback (0-0.99), a wet/Dry Mix (0-1.0), and an additional feature of a balanced input.
 
